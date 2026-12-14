@@ -11,11 +11,11 @@ description: 帮 Windows 11 x64 新手从 Sound Party Companion 的 GitHub Relea
 
 1. 打开 [项目的 Latest Release](https://github.com/fang-123559/SoundPartyCompanion/releases/latest)。用户指定版本时，到同一仓库的 [Releases](https://github.com/fang-123559/SoundPartyCompanion/releases) 找对应的正式发布。
 2. 在同一版本的 `Assets` 里选 `SoundPartyCompanion-Setup-<版本>-win-x64.exe` 和同名 `.exe.sha256` 文件。页面读不到附件列表时，查询 [GitHub Releases API](https://api.github.com/repos/fang-123559/SoundPartyCompanion/releases/latest)，从 `assets` 读取匹配附件的 `name` 和 `browser_download_url`。指定版本时用该 API 的 `/releases/tags/<tag>` 路径。根据实际附件给出版本和链接。`Source code (zip)`、打包报告和 GitHub Actions 产物跳过。
-3. 当前环境无法联网核实新版时，可以提供下面已验证的 `v0.1.1` 备用链接，明确其版本。缺少匹配附件时，告诉用户缺的是哪一项。用户电脑打不开 GitHub 时，让用户提供浏览器报错，区分发布页打不开和文件下载失败。使用该项目 GitHub 发布附件作为下载来源。公开附件无需 GitHub 账号或网盘会员。
+3. 当前环境无法联网核实新版时，可以提供下面的 `v0.1.4` 备用链接，明确其版本。缺少匹配附件时，告诉用户缺的是哪一项。用户电脑打不开 GitHub 时，让用户提供浏览器报错，区分发布页打不开和文件下载失败。使用该项目 GitHub 发布附件作为下载来源。公开附件无需 GitHub 账号或网盘会员。
 
-- [v0.1.1 发布页](https://github.com/fang-123559/SoundPartyCompanion/releases/tag/v0.1.1)
-- [v0.1.1 Windows x64 安装包](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.1/SoundPartyCompanion-Setup-0.1.1-win-x64.exe)
-- [v0.1.1 SHA256 校验文件](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.1/SoundPartyCompanion-Setup-0.1.1-win-x64.exe.sha256)
+- [v0.1.4 发布页](https://github.com/fang-123559/SoundPartyCompanion/releases/tag/v0.1.4)
+- [v0.1.4 Windows x64 安装包](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe)
+- [v0.1.4 SHA256 校验文件](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe.sha256)
 
 ## 下载并校验
 
@@ -26,7 +26,9 @@ description: 帮 Windows 11 x64 新手从 Sound Party Companion 的 GitHub Relea
 
 ## 指导用户安装
 
-校验通过后，指导用户在 Windows 蓝牙设置中配对音箱并保持蓝牙开启，由用户亲自双击安装包、按向导操作，再从开始菜单打开 `Sound Party Companion`。`v0.1.1` 自带 .NET 运行库，按发布说明使用普通用户权限安装。用户遇到 Windows 拦截时，请其提供提示原文，按该版本的发布说明帮助判断。
+校验通过后，指导用户在 Windows 蓝牙设置中配对音箱并保持蓝牙开启，由用户亲自双击安装包、按向导操作，再从开始菜单打开 `Sound Party Companion`。`v0.1.4` 自带 .NET 运行库，按发布说明使用普通用户权限安装。用户遇到 Windows 拦截时，请其提供提示原文，按该版本的发布说明帮助判断。
+
+用户想启用 `v0.1.4` 的均衡器时，指导其选择小米音箱的立体声输出，再在组件中点「均衡器 → 启用均衡器」。完整版自带 Equalizer APO，需要设置时由用户授权一次，组件自动安装或复用 APO 并绑定音箱。调整滑块或点预设后，点击「应用」。
 
 ### 双击安装包没有反应
 

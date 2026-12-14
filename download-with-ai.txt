@@ -2,9 +2,9 @@
 
 请从项目发布页 https://github.com/fang-123559/SoundPartyCompanion/releases/latest 找到最新正式版。在页面底部的 Assets（下载文件）里，找名为 SoundPartyCompanion-Setup-<版本>-win-x64.exe 的安装包和同名的 .exe.sha256 校验文件。Assets 读不到时，查 https://api.github.com/repos/fang-123559/SoundPartyCompanion/releases/latest 的 assets 列表，使用其中的 browser_download_url。请给出实际查到的版本和链接。GitHub 的公开安装包可以直接下载，无需登录或开网盘会员。Source code (zip) 是源码压缩包，请跳过。
 
-如果你无法联网核实新版，可以给我下面这组已核实的 v0.1.1 备用链接，并说明版本。若链接在我电脑上也打不开，请让我把浏览器报错发给你，帮我判断卡在哪一步。下载来源限于这个项目的 GitHub 发布页及其附件。
-安装包 https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.1/SoundPartyCompanion-Setup-0.1.1-win-x64.exe
-校验文件 https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.1/SoundPartyCompanion-Setup-0.1.1-win-x64.exe.sha256
+如果你无法联网核实新版，可以给我下面这组 v0.1.4 备用链接，并说明版本。若链接在我电脑上也打不开，请让我把浏览器报错发给你，帮我判断卡在哪一步。下载来源限于这个项目的 GitHub 发布页及其附件。
+安装包 https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe
+校验文件 https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe.sha256
 
 如果我请你代下载，而且你能操作这台 Windows 电脑，请保存到我指定的目录或浏览器默认下载位置，确认文件下载完成并告诉我实际保存路径。如果你只能提供链接或在远程环境下载，请让我在自己的 Windows 电脑上用浏览器打开直链，按 Ctrl+J 查看下载进度和文件位置。
 
@@ -12,6 +12,8 @@
 Get-FileHash -Algorithm SHA256 -LiteralPath "C:\路径\安装包.exe"
 
 如果校验结果不一致，请让我停止并回项目发布页重新下载。如果暂时无法完成校验，请告诉我缺哪一步。校验一致后，请指导我在 Windows 蓝牙设置中配对音箱，然后由我自己双击安装包，按安装向导操作，最后从开始菜单打开 Sound Party Companion。如果 Windows 提示拦截，请让我把提示原文发给你。
+
+v0.1.4 完整安装包自带 Equalizer APO。如果我想用均衡器，请指导我把小米音箱设为当前立体声输出，在组件里展开「均衡器」并点「启用均衡器」。需要设置时由我授权一次，组件会自动安装或复用 APO 并绑定音箱。调整频段或选择预设后，点击「应用」。
 
 如果我说“双击安装包没有反应”，请先确认我双击的这份安装包来自项目的 GitHub 发布页，且 SHA256 与同版本校验文件一致。满足这两个条件后，再指导我按下面的步骤排查。
 1. 在资源管理器中右键点击这份安装包，打开“属性 → 常规”，找到窗口底部的“安全”提示，看看提示右侧有没有“解除锁定”复选框。
