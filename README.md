@@ -2,6 +2,8 @@
 
 这个仓库帮助第一次使用 GitHub 的 Windows 11 x64 用户，通过 **AI 对话提示词**或 **Agent Skill** 获取 Sound Party Companion 安装包。主项目提供完整安装包、同版 SHA‑256 校验文件和使用说明。[主项目最新正式版](https://github.com/fang-123559/SoundPartyCompanion/releases/latest)
 
+也可下载 `v0.1.4` 社媒分发版 ZIP。完整解压后，打开《更新与使用说明》，并用 GitHub 的同版校验文件核对安装包。[夸克网盘 ZIP](https://pan.quark.cn/s/66682266f051) · [v0.1.4 SHA‑256 校验文件](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe.sha256)
+
 - **AI 助手提示词**：复制[提示词全文](./download-with-ai.txt)，发送给豆包或其他 AI 聊天助手，请它提供安装包直链并逐步指导下载。
 - **Agent Skill**：将 [Skill ZIP](https://github.com/fang-123559/Sound-Party-Companion-AI-Agent-download/releases/latest/download/download-sound-party-companion.zip) 导入支持导入 Skill 的 Agent。具备本机下载权限的 Agent 可以代下载并校验文件，也可以提供链接和手动操作步骤。
 

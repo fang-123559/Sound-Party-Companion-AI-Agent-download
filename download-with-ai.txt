@@ -2,9 +2,11 @@
 
 请从项目发布页 https://github.com/fang-123559/SoundPartyCompanion/releases/latest 找到最新正式版。在页面底部的 Assets（下载文件）里，找名为 SoundPartyCompanion-Setup-<版本>-win-x64.exe 的安装包和同名的 .exe.sha256 校验文件。Assets 读不到时，查 https://api.github.com/repos/fang-123559/SoundPartyCompanion/releases/latest 的 assets 列表，使用其中的 browser_download_url。请给出实际查到的版本和链接。GitHub 的公开安装包可以直接下载，无需登录或开网盘会员。Source code (zip) 是源码压缩包，请跳过。
 
-如果你无法联网核实新版，可以给我下面这组 v0.1.4 备用链接，并说明版本。若链接在我电脑上也打不开，请让我把浏览器报错发给你，帮我判断卡在哪一步。下载来源限于这个项目的 GitHub 发布页及其附件。
+如果你无法联网核实新版，可以给我下面这组 v0.1.4 备用链接，并说明版本。若链接在我电脑上也打不开，请让我把浏览器报错发给你，帮我判断卡在哪一步。请使用项目的 GitHub 发布附件或下面列出的夸克网盘链接。
 安装包 https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe
 校验文件 https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe.sha256
+
+如果我希望用夸克网盘，请给我 v0.1.4 社媒分发版 ZIP 的分享链接 https://pan.quark.cn/s/66682266f051 。指导我下载并完整解压，再打开《更新与使用说明》，用上面的 GitHub 校验文件核对解压出的安装包。
 
 如果我请你代下载，而且你能操作这台 Windows 电脑，请保存到我指定的目录或浏览器默认下载位置，确认文件下载完成并告诉我实际保存路径。如果你只能提供链接或在远程环境下载，请让我在自己的 Windows 电脑上用浏览器打开直链，按 Ctrl+J 查看下载进度和文件位置。
 
@@ -15,7 +17,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "C:\路径\安装包.exe"
 
 v0.1.4 完整安装包自带 Equalizer APO。如果我想用均衡器，请指导我把小米音箱设为当前立体声输出，在组件里展开「均衡器」并点「启用均衡器」。需要设置时由我授权一次，组件会自动安装或复用 APO 并绑定音箱。调整频段或选择预设后，点击「应用」。
 
-如果我说“双击安装包没有反应”，请先确认我双击的这份安装包来自项目的 GitHub 发布页，且 SHA256 与同版本校验文件一致。满足这两个条件后，再指导我按下面的步骤排查。
+如果我说“双击安装包没有反应”，请先确认我双击的这份安装包来自项目的 GitHub 发布页或上面列出的夸克网盘分享，且 SHA256 与 GitHub 发布页的同版本校验文件一致。满足这两个条件后，再指导我按下面的步骤排查。
 1. 在资源管理器中右键点击这份安装包，打开“属性 → 常规”，找到窗口底部的“安全”提示，看看提示右侧有没有“解除锁定”复选框。
 2. 如果有，勾选“解除锁定”，点击“应用 → 确定”，再双击同一个文件。这一步只移除这份文件的下载标记。如果弹出了安装向导，就继续按向导安装。
 3. 如果没有“解除锁定”选项，或重试后仍未弹出安装向导，请带我到“Windows 安全中心 → 病毒和威胁防护 → 保护历史记录”，查看有没有与这份安装包相关的记录。请让我告诉你 Windows 版本、重试结果，以及看到的提示原文。
