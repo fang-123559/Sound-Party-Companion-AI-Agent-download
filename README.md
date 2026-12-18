@@ -2,7 +2,7 @@
 
 这个仓库帮助第一次使用 GitHub 的 Windows 11 x64 用户，通过 **AI 对话提示词**或 **Agent Skill** 获取 Sound Party Companion 安装包。主项目提供完整安装包、同版 SHA‑256 校验文件和使用说明。[主项目最新正式版](https://github.com/fang-123559/SoundPartyCompanion/releases/latest)
 
-也可下载 `v0.1.4` 社媒分发版 ZIP。完整解压后，打开《更新与使用说明》，并用 GitHub 的同版校验文件核对安装包。[夸克网盘 ZIP](https://pan.quark.cn/s/66682266f051) · [v0.1.4 SHA‑256 校验文件](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.4/SoundPartyCompanion-Setup-0.1.4-win-x64.exe.sha256)
+也可下载 `v0.1.5` 社媒分发版 ZIP。完整解压后，打开《更新与使用说明》，并用 GitHub 的同版校验文件核对安装包。[GitHub ZIP](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.5/SoundPartyCompanion-0.1.5-Windows-x64.zip) · [v0.1.5 SHA‑256 校验文件](https://github.com/fang-123559/SoundPartyCompanion/releases/download/v0.1.5/SoundPartyCompanion-Setup-0.1.5-win-x64.exe.sha256)
 
 - **AI 助手提示词**：复制[提示词全文](./download-with-ai.txt)，发送给豆包或其他 AI 聊天助手，请它提供安装包直链并逐步指导下载。
 - **Agent Skill**：将 [Skill ZIP](https://github.com/fang-123559/Sound-Party-Companion-AI-Agent-download/releases/latest/download/download-sound-party-companion.zip) 导入支持导入 Skill 的 Agent。具备本机下载权限的 Agent 可以代下载并校验文件，也可以提供链接和手动操作步骤。
@@ -13,7 +13,7 @@
 
 ## 豆包对话
 
-打开[豆包提示词](./download-with-ai.txt)，复制全文并发给豆包。可指定 `v0.1.4` 或要求获取最新正式版。按它给出的链接和步骤在 Windows 电脑上下载。
+打开[豆包提示词](./download-with-ai.txt)，复制全文并发给豆包。可指定 `v0.1.5` 或要求获取最新正式版。按它给出的链接和步骤在 Windows 电脑上下载。
 
 ![P3：豆包对话返回安装包和 SHA256 校验文件的 GitHub 下载链接](./assets/doubao-chat.png)
 
@@ -32,7 +32,7 @@
 
 ## 首次启用均衡器
 
-`v0.1.4` 完整安装包自带 Equalizer APO。连接小米音箱并选为立体声输出后，在组件中点「启用均衡器」。需要设置时授权一次，组件就会自动安装或复用 APO 并绑定音箱。[v0.1.4 使用说明](https://github.com/fang-123559/SoundPartyCompanion/blob/v0.1.4/docs/desktop-eq-acceptance.md)
+`v0.1.5` 完整安装包自带 Equalizer APO。连接小米音箱并选为立体声输出后，在组件中点「启用均衡器」。需要设置时授权一次，组件就会自动安装或复用 APO 并绑定音箱。[v0.1.5 使用说明](https://github.com/fang-123559/SoundPartyCompanion/blob/v0.1.5/docs/release-0.1.5.md)
 
 ## v0.1.1 历史下载验证
 
